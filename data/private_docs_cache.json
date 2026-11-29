@@ -4493,5 +4493,77 @@
   "regions": [],
   "basis": "공고서 글자 추출 실패(스캔본)",
   "docs_v2": true
+ },
+ "R26BK01862575": {
+  "read": false,
+  "doc": "",
+  "licenses": [],
+  "regions": [],
+  "basis": "공고서 글자 추출 실패(스캔본)",
+  "docs_v2": true
+ },
+ "R26BK01863270": {
+  "read": true,
+  "doc": "입찰유의서1.pdf",
+  "licenses": [
+   "전기공사업",
+   "정보통신공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01861709": {
+  "read": true,
+  "doc": "1. 장위6구역_공원관리소 등 건축공사_재입찰공고문.pdf",
+  "licenses": [
+   "건축공사업",
+   "토목건축공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01863302": {
+  "read": true,
+  "doc": "스마트팜 수경재배시스템 고도화 기술지원사업 입찰공고문.hwp",
+  "licenses": [
+   "금속창호·지붕건축물조립공사업",
+   "금속구조물·창호·온실공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01860599": {
+  "read": true,
+  "doc": "농업회사법인_자연드림(주)_입찰공고문_261127.pdf",
+  "licenses": [
+   "건축공사업",
+   "토목건축공사업"
+  ],
+  "regions": [
+   "강원특별자치도"
+  ],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01862484": {
+  "read": false,
+  "doc": "",
+  "licenses": [],
+  "regions": [],
+  "basis": "공고서 글자 추출 실패(스캔본)",
+  "docs_v2": true
+ },
+ "R26BK01862532": {
+  "read": true,
+  "doc": "입찰공고문_소각회수열 스팀네트워크 공동 활용을 통한 온실가스 감축 사업.hwpx",
+  "licenses": [
+   "기계설비·가스공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
  }
 }

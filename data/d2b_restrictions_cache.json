@@ -24471,5 +24471,480 @@
    "variance_pct": "-2.0~2.0"
   },
   "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19813&negn_pldt=20261203&dprt_code=LNF&ordr_year=2026&negn_degr=1&anmt_numb=LNF0224&pageDivs=E"
+ },
+ "UMM1379": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "regions": [
+   "강원특별자치도"
+  ],
+  "basis_info": {
+   "base_amount": 338497050,
+   "a_value": 21562862,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=UMM&anmt_divs=B&anmt_numb=UMM1379&rqst_degr=1&dcsn_numb=2026-19841&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19841&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LKH0152": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "regions": [
+   "경상남도"
+  ],
+  "basis_info": {
+   "base_amount": 136125000,
+   "a_value": 7824659,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=LKH&anmt_divs=B&anmt_numb=LKH0152&rqst_degr=1&dcsn_numb=2026-19905&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19905&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LPC0227": {
+  "licenses": [
+   "건축공사업",
+   "토목건축공사업",
+   "지반조성,포장공사업"
+  ],
+  "regions": [
+   "경기도"
+  ],
+  "basis_info": {
+   "base_amount": 827348000,
+   "a_value": 49408871,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=LPC&anmt_divs=B&anmt_numb=LPC0227&rqst_degr=1&dcsn_numb=2026-19846&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19846&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LKT0228": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "regions": [
+   "전남광주통합특별시"
+  ],
+  "basis_info": {
+   "base_amount": 42407000,
+   "a_value": 2269967,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19874&negn_pldt=20261203&dprt_code=LKT&ordr_year=2026&negn_degr=1&anmt_numb=LKT0228&pageDivs=E"
+ },
+ "LMH0251": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "regions": [
+   "경기도"
+  ],
+  "basis_info": {
+   "base_amount": 111778000,
+   "a_value": 7905943,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19820&negn_pldt=20261203&dprt_code=LMH&ordr_year=2026&negn_degr=1&anmt_numb=LMH0251&pageDivs=E"
+ },
+ "UMM1378": {
+  "licenses": [
+   "구조물해체ㆍ비계공사업"
+  ],
+  "regions": [],
+  "basis_info": {
+   "base_amount": 1148587722,
+   "a_value": 74199846,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=UMM&anmt_divs=B&anmt_numb=UMM1378&rqst_degr=1&dcsn_numb=2026-19868&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19868&lv2Divs=1&cont_mthd=A&pageDivs=E1&lv1_divs=PEB"
+ },
+ "UMM1376": {
+  "licenses": [
+   "기계설비,가스공사업"
+  ],
+  "regions": [
+   "강원특별자치도"
+  ],
+  "basis_info": {
+   "base_amount": 291747050,
+   "a_value": 13086872,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=UMM&anmt_divs=B&anmt_numb=UMM1376&rqst_degr=1&dcsn_numb=2026-19840&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19840&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "UMM1377": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "regions": [
+   "강원특별자치도"
+  ],
+  "basis_info": {
+   "base_amount": 590586270,
+   "a_value": 37383939,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=UMM&anmt_divs=B&anmt_numb=UMM1377&rqst_degr=1&dcsn_numb=2026-19814&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19814&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "UMM1374": {
+  "licenses": [
+   "토양정화업"
+  ],
+  "regions": [],
+  "basis_info": {
+   "base_amount": 965687154,
+   "a_value": 41596878,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=UMM&anmt_divs=B&anmt_numb=UMM1374&rqst_degr=1&dcsn_numb=2026-19811&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19811&lv2Divs=1&cont_mthd=A&pageDivs=E1&lv1_divs=PEB"
+ },
+ "UMM1375": {
+  "licenses": [
+   "건축공사업",
+   "토목건축공사업",
+   "지반조성,포장공사업"
+  ],
+  "regions": [
+   "강원특별자치도"
+  ],
+  "basis_info": {
+   "base_amount": 3759874500,
+   "a_value": 210580235,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=UMM&anmt_divs=B&anmt_numb=UMM1375&rqst_degr=1&dcsn_numb=2026-19726&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19726&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "UHD0037": {
+  "licenses": [
+   "토목공사업",
+   "토목건축공사업",
+   "지반조성,포장공사업"
+  ],
+  "regions": [
+   "인천광역시"
+  ],
+  "basis_info": {
+   "base_amount": 660302940,
+   "a_value": 42245604,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=UHD&anmt_divs=B&anmt_numb=UHD0037&rqst_degr=1&dcsn_numb=2026-19869&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19869&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LKH0151": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "regions": [
+   "경상남도"
+  ],
+  "basis_info": {},
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=LKH&anmt_divs=J&anmt_numb=LKH0151&rqst_degr=2&dcsn_numb=2026-19939&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19939&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LDA0212": {
+  "licenses": [
+   "구조물해체ㆍ비계공사업"
+  ],
+  "regions": [
+   "경기도"
+  ],
+  "basis_info": {
+   "base_amount": 229490000,
+   "a_value": 14597381,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=LDA&anmt_divs=B&anmt_numb=LDA0212&rqst_degr=1&dcsn_numb=2026-19904&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19904&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LPN0227": {
+  "licenses": [
+   "구조물해체ㆍ비계공사업"
+  ],
+  "regions": [
+   "경기도"
+  ],
+  "basis_info": {
+   "base_amount": 248630391,
+   "a_value": 13733922,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=LPN&anmt_divs=B&anmt_numb=LPN0227&rqst_degr=1&dcsn_numb=2026-19854&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19854&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LPC0228": {
+  "licenses": [
+   "토목공사업",
+   "토목건축공사업",
+   "지반조성,포장공사업"
+  ],
+  "regions": [
+   "경기도"
+  ],
+  "basis_info": {
+   "base_amount": 2456622000,
+   "a_value": 145437254,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=LPC&anmt_divs=B&anmt_numb=LPC0228&rqst_degr=1&dcsn_numb=2026-19873&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19873&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LKT0227": {
+  "licenses": [
+   "기계설비,가스공사업"
+  ],
+  "regions": [
+   "전남광주통합특별시"
+  ],
+  "basis_info": {
+   "base_amount": 227423000,
+   "a_value": 10913694,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=LKT&anmt_divs=B&anmt_numb=LKT0227&rqst_degr=1&dcsn_numb=2026-19887&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19887&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LKT0235": {
+  "licenses": [
+   "토양정화업"
+  ],
+  "regions": [],
+  "basis_info": {},
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=LKT&anmt_divs=B&anmt_numb=LKT0235&rqst_degr=1&dcsn_numb=2026-19879&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19879&lv2Divs=1&cont_mthd=A&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LKT0230": {
+  "licenses": [
+   "토목건축공사업",
+   "건축공사업"
+  ],
+  "regions": [
+   "전남광주통합특별시"
+  ],
+  "basis_info": {},
+  "url": "https://www.d2b.go.kr/peb/bid/announceView.do?dprt_code=LKT&anmt_divs=B&anmt_numb=LKT0230&rqst_degr=1&dcsn_numb=2026-19875&rqst_year=2026&anmt_date=20261127&csrt_numb=2026-19875&lv2Divs=1&cont_mthd=C&pageDivs=E1&lv1_divs=PEB"
+ },
+ "LHQ0209": {
+  "licenses": [
+   "실내건축공사업"
+  ],
+  "regions": [
+   "경상북도"
+  ],
+  "basis_info": {
+   "base_amount": 35430000,
+   "a_value": 665137,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19843&negn_pldt=20261203&dprt_code=LHQ&ordr_year=2026&negn_degr=1&anmt_numb=LHQ0209&pageDivs=E"
+ },
+ "LHQ0210": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "regions": [
+   "대구광역시"
+  ],
+  "basis_info": {
+   "base_amount": 63793270,
+   "a_value": 970079,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19858&negn_pldt=20261203&dprt_code=LHQ&ordr_year=2026&negn_degr=1&anmt_numb=LHQ0210&pageDivs=E"
+ },
+ "LKT0229": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "regions": [
+   "전남광주통합특별시"
+  ],
+  "basis_info": {
+   "base_amount": 139521000,
+   "a_value": 6448074,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19881&negn_pldt=20261203&dprt_code=LKT&ordr_year=2026&negn_degr=1&anmt_numb=LKT0229&pageDivs=E"
+ },
+ "LKH0148": {
+  "licenses": [
+   "기계설비,가스공사업"
+  ],
+  "regions": [
+   "경상남도"
+  ],
+  "basis_info": {
+   "base_amount": 82383000,
+   "a_value": 3228390,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19891&negn_pldt=20261203&dprt_code=LKH&ordr_year=2026&negn_degr=1&anmt_numb=LKH0148&pageDivs=E"
+ },
+ "LKH0149": {
+  "licenses": [
+   "전문소방시설공사업",
+   "일반소방시설공사업(기계)"
+  ],
+  "regions": [
+   "경상남도"
+  ],
+  "basis_info": {
+   "base_amount": 17185000,
+   "a_value": 633834,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19896&negn_pldt=20261203&dprt_code=LKH&ordr_year=2026&negn_degr=1&anmt_numb=LKH0149&pageDivs=E"
+ },
+ "LDA0207": {
+  "licenses": [
+   "구조물해체ㆍ비계공사업"
+  ],
+  "regions": [
+   "경기도"
+  ],
+  "basis_info": {
+   "base_amount": 98812000,
+   "a_value": 5800241,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19903&negn_pldt=20261203&dprt_code=LDA&ordr_year=2026&negn_degr=1&anmt_numb=LDA0207&pageDivs=E"
+ },
+ "LKH0150": {
+  "licenses": [
+   "금속창호ㆍ지붕건축물조립공사업"
+  ],
+  "regions": [
+   "경상남도"
+  ],
+  "basis_info": {
+   "base_amount": 4987360,
+   "a_value": 0,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19935&negn_pldt=20261203&dprt_code=LKH&ordr_year=2026&negn_degr=1&anmt_numb=LKH0150&pageDivs=E"
+ },
+ "UMM1380": {
+  "licenses": [
+   "전문소방시설공사업",
+   "일반소방시설공사업(기계)"
+  ],
+  "regions": [
+   "강원특별자치도"
+  ],
+  "basis_info": {
+   "base_amount": 56315680,
+   "a_value": 2892933,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19815&negn_pldt=20261203&dprt_code=UMM&ordr_year=2026&negn_degr=1&anmt_numb=UMM1380&pageDivs=E"
+ },
+ "LQH0087": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "regions": [
+   "경기도 남양주시"
+  ],
+  "basis_info": {
+   "base_amount": 24977110,
+   "a_value": 482095,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19876&negn_pldt=20261203&dprt_code=LQH&ordr_year=2026&negn_degr=2&anmt_numb=LQH0087&pageDivs=E"
+ },
+ "LQH0086": {
+  "licenses": [
+   "실내건축공사업"
+  ],
+  "regions": [
+   "경기도 남양주시"
+  ],
+  "basis_info": {
+   "base_amount": 14948230,
+   "a_value": 0,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19882&negn_pldt=20261203&dprt_code=LQH&ordr_year=2026&negn_degr=1&anmt_numb=LQH0086&pageDivs=E"
+ },
+ "LQH0088": {
+  "licenses": [
+   "실내건축공사업"
+  ],
+  "regions": [
+   "경기도 양주시"
+  ],
+  "basis_info": {
+   "base_amount": 25247350,
+   "a_value": 484171,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19888&negn_pldt=20261203&dprt_code=LQH&ordr_year=2026&negn_degr=1&anmt_numb=LQH0088&pageDivs=E"
+ },
+ "LQH0090": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "regions": [
+   "경기도 남양주시"
+  ],
+  "basis_info": {
+   "base_amount": 24977110,
+   "a_value": 482095,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19890&negn_pldt=20261203&dprt_code=LQH&ordr_year=2026&negn_degr=1&anmt_numb=LQH0090&pageDivs=E"
+ },
+ "LQH0089": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "regions": [
+   "경기도 양주시"
+  ],
+  "basis_info": {
+   "base_amount": 14818090,
+   "a_value": 0,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19901&negn_pldt=20261203&dprt_code=LQH&ordr_year=2026&negn_degr=1&anmt_numb=LQH0089&pageDivs=E"
+ },
+ "LMH0249": {
+  "licenses": [
+   "토목공사업",
+   "토목건축공사업",
+   "지반조성,포장공사업"
+  ],
+  "regions": [
+   "경기도"
+  ],
+  "basis_info": {
+   "base_amount": 434496000,
+   "a_value": 26086176,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19839&negn_pldt=20261203&dprt_code=LMH&ordr_year=2026&negn_degr=1&anmt_numb=LMH0249&pageDivs=E"
+ },
+ "LMH0250": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "regions": [
+   "경기도"
+  ],
+  "basis_info": {
+   "base_amount": 65440000,
+   "a_value": 3919345,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19866&negn_pldt=20261203&dprt_code=LMH&ordr_year=2026&negn_degr=1&anmt_numb=LMH0250&pageDivs=E"
+ },
+ "LNR0106": {
+  "licenses": [
+   "기계설비,가스공사업"
+  ],
+  "regions": [
+   "경기도 가평군",
+   "경기도 의정부시",
+   "경기도 남양주시",
+   "경기도 양주시",
+   "경기도 포천시"
+  ],
+  "basis_info": {
+   "base_amount": 29997710,
+   "a_value": 0,
+   "variance_pct": "-2.0~2.0"
+  },
+  "url": "https://www.d2b.go.kr/peb/openNego/openNegoPlanView.do?csrt_numb=2026-19907&negn_pldt=20261204&dprt_code=LNR&ordr_year=2026&negn_degr=1&anmt_numb=LNR0106&pageDivs=E"
  }
 }
