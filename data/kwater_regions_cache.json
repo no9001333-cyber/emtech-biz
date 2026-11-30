@@ -3801,5 +3801,46 @@
    "토목건축공사업"
   ],
   "notice_url": "https://ebid.kwater.or.kr/sc/file/downloadAtchFileOne.do?xmlValue=%7B%22atchflId%22%3A+%22FMS26112715335724601%22%2C+%22fileSeq%22%3A+1%7D"
+ },
+ "B3202604221": {
+  "found": true,
+  "method": "수의계약(시담)",
+  "qualification": "주식회사 에스이씨 아이(633-81-02210)와의 수의시담 건입니다.",
+  "regions": [],
+  "basis": "",
+  "checked_at": "2026-11-30 13:51",
+  "private": true
+ },
+ "B3202604217": {
+  "found": true,
+  "method": "수의계약(시담)",
+  "qualification": "본 건은 \"주식회사 우리기술\"과 수의시담으로 진행합니다.",
+  "regions": [],
+  "basis": "",
+  "checked_at": "2026-11-30 13:51",
+  "private": true
+ },
+ "B3202604220": {
+  "found": true,
+  "method": "제한경쟁",
+  "qualification": "- 제한경쟁(지역제한 : 경기도) 건입니다.\n- 낙찰하한율 : 89.745%\n* 입찰참가자격 등 자세한 내용은 반드시 입찰공고문을 확인하시기 바랍니다.",
+  "regions": [
+   "경기도"
+  ],
+  "basis": "참가자격 문구",
+  "checked_at": "2026-11-30 13:51",
+  "licenses": [
+   "전기공사업"
+  ],
+  "notice_url": "https://ebid.kwater.or.kr/sc/file/downloadAtchFileOne.do?xmlValue=%7B%22atchflId%22%3A+%22FMS26113013140132391%22%2C+%22fileSeq%22%3A+1%7D"
+ },
+ "B3202604215": {
+  "found": true,
+  "method": "수의계약(시담)",
+  "qualification": "· \"주식회사 대한중전기\"과 수의시담으로 진행하는 건 입니다.",
+  "regions": [],
+  "basis": "",
+  "checked_at": "2026-11-30 13:51",
+  "private": true
  }
 }

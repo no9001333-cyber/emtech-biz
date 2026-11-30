@@ -4565,5 +4565,54 @@
   "regions": [],
   "basis": "",
   "docs_v2": true
+ },
+ "R26BK01864455": {
+  "read": true,
+  "doc": "붙임1. 산본11구역 재건축사업 입찰공고문.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01865020": {
+  "read": true,
+  "doc": "시방서.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01864709": {
+  "read": true,
+  "doc": "261130_시공자 선정 입찰공고문.hwpx",
+  "licenses": [
+   "토목공사업",
+   "건축공사업",
+   "토목건축공사업",
+   "조경공사업",
+   "소방시설공사업",
+   "전문소방시설공사업",
+   "전기공사업",
+   "정보통신공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01864996": {
+  "read": true,
+  "doc": "사업내용(신재섭).pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01864995": {
+  "read": true,
+  "doc": "모수포조성공사입찰공고문 및 공사 시방서_20261130.hwp",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
  }
 }
