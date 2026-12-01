@@ -3842,5 +3842,49 @@
   "basis": "",
   "checked_at": "2026-11-30 13:51",
   "private": true
+ },
+ "B3202604229": {
+  "found": true,
+  "method": "소액전자",
+  "qualification": "* 자세한 내용은 반드시 제공문서를 확인하여 주시기 바랍니다.",
+  "regions": [
+   "충청남도"
+  ],
+  "basis": "공고문(1._견적서제출안내문_안전난간.hwp)",
+  "checked_at": "2026-12-02 08:39",
+  "licenses": [
+   "금속창호‧지붕건축물조립공사업"
+  ],
+  "notice_url": "https://ebid.kwater.or.kr/sc/file/downloadAtchFileOne.do?xmlValue=%7B%22atchflId%22%3A+%22FMS26120110543741907%22%2C+%22fileSeq%22%3A+1%7D"
+ },
+ "B3202604227": {
+  "found": true,
+  "method": "제한경쟁",
+  "qualification": "ㅁ 시공능력제한 및 지역의무공동도급 대상 공고입니다.\nㅁ 낙찰하한율 : 88.745%\nㅁ 공고문 및 제공문서 확인 후 입찰에 참여하여 주시기 바랍니다.",
+  "regions": [
+   "울산광역시",
+   "경상북도",
+   "경상남도"
+  ],
+  "basis": "공고문(공고문(활선_음성경보기_및_미믹).hwp)",
+  "checked_at": "2026-12-02 08:39",
+  "licenses": [
+   "전기공사업"
+  ],
+  "notice_url": "https://ebid.kwater.or.kr/sc/file/downloadAtchFileOne.do?xmlValue=%7B%22atchflId%22%3A+%22FMS26120108482739534%22%2C+%22fileSeq%22%3A+1%7D"
+ },
+ "B3202604237": {
+  "found": true,
+  "method": "제한경쟁",
+  "qualification": "공고문 및 시방서를 필히 숙지하시어 입찰에 참가해 주시기 바랍니다.",
+  "regions": [],
+  "basis": "공고문에서 지역 문구를 못 찾음",
+  "checked_at": "2026-12-02 08:39",
+  "licenses": [
+   "전문공사업",
+   "조경식재·시설물공사업",
+   "조경식재공사업"
+  ],
+  "notice_url": "https://ebid.kwater.or.kr/sc/file/downloadAtchFileOne.do?xmlValue=%7B%22atchflId%22%3A+%22FMS26120113490643892%22%2C+%22fileSeq%22%3A+1%7D"
  }
 }

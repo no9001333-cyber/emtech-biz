@@ -15608,5 +15608,158 @@
   "license_logic": null,
   "regions": [],
   "checked_at": "2026-11-30 13:51"
+ },
+ "E012608424": {
+  "licenses": [
+   "지반조성·포장공사업",
+   "전기공사업"
+  ],
+  "license_logic": "And",
+  "regions": [
+   "전남광주"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608410": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "인천"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608402": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608413": {
+  "licenses": [
+   "실내건축공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "인천"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608405": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "서울"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E082600456": {
+  "licenses": [
+   "상·하수도설비공사업",
+   "기계가스설비공사업"
+  ],
+  "license_logic": "Or",
+  "regions": [],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E102600512": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [
+   "전남광주"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E052600462": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E042600471": {
+  "licenses": [
+   "산업.환경설비공사업",
+   "기계가스설비공사업"
+  ],
+  "license_logic": "Or",
+  "regions": [],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608400": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608393": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "전남광주"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608395": {
+  "licenses": [
+   "감리업(전력종합감리)",
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": "Or",
+  "regions": [
+   "전남광주"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608403": {
+  "licenses": [
+   "감리업(전력종합감리)",
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": "Or",
+  "regions": [
+   "전남광주"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608385": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608368": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "전북"
+  ],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608381": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-02 08:39"
+ },
+ "E012608380": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-02 08:39"
  }
 }
