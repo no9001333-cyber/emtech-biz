@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-02 08:17",
+  "checked_at": "2026-12-03 08:22",
   "sources": [
     {
       "source": "나라장터",
       "ok": true,
-      "count": 29200,
-      "note": "29200건 수집"
+      "count": 30154,
+      "note": "30154건 수집"
     },
     {
       "source": "LH",
       "ok": true,
-      "count": 347,
-      "note": "347건 수집"
+      "count": 357,
+      "note": "357건 수집"
     },
     {
       "source": "국방전자조달(D2B)",
       "ok": true,
-      "count": 502,
-      "note": "502건 수집"
+      "count": 529,
+      "note": "529건 수집"
     },
     {
       "source": "한국수자원공사",
@@ -28,32 +28,32 @@
     {
       "source": "한국전력공사",
       "ok": true,
-      "count": 351,
-      "note": "351건 수집"
+      "count": 349,
+      "note": "349건 수집"
     },
     {
       "source": "한국가스공사",
       "ok": true,
-      "count": 102,
-      "note": "102건 수집"
+      "count": 105,
+      "note": "105건 수집"
     },
     {
       "source": "국가철도공단",
       "ok": true,
-      "count": 14,
-      "note": "14건 수집"
+      "count": 12,
+      "note": "12건 수집"
     },
     {
       "source": "나라장터 낙찰정보",
       "ok": true,
-      "count": 15204,
-      "note": "15204건 수집"
+      "count": 15456,
+      "note": "15456건 수집"
     },
     {
       "source": "LH 낙찰정보",
       "ok": true,
-      "count": 62,
-      "note": "62건 수집"
+      "count": 61,
+      "note": "61건 수집"
     }
   ]
 }

@@ -4740,5 +4740,95 @@
   "regions": [],
   "basis": "",
   "docs_v2": true
+ },
+ "R26BK01872599": {
+  "read": true,
+  "doc": "1. 입찰공고문(건설공사) 재공고.hwpx",
+  "licenses": [
+   "토목건축공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01872766": {
+  "read": true,
+  "doc": "현우산호맨션_소규모재건축사업_시공사선정입찰_재공고문.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01874145": {
+  "read": true,
+  "doc": "모수포조성공사입찰공고문 및 공사 시방서_20261202.hwp",
+  "licenses": [],
+  "regions": [
+   "경기도 화성"
+  ],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01874376": {
+  "read": true,
+  "doc": "1. 입찰공고문.pdf",
+  "licenses": [
+   "토목공사업",
+   "건축공사업",
+   "조경공사업",
+   "소방시설공사업",
+   "전기공사업",
+   "정보통신공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01873843": {
+  "read": true,
+  "doc": "사업내용(신재섭).pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01870832": {
+  "read": true,
+  "doc": "과업지시서.pdf",
+  "licenses": [
+   "실내건축공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01873503": {
+  "read": true,
+  "doc": "수냉식에어컨 공고 (2026.12.02).pdf",
+  "licenses": [
+   "기계설비공사업",
+   "난방공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01873056": {
+  "read": true,
+  "doc": "1. 입찰공고문(재공고).hwpx",
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01873943": {
+  "read": true,
+  "doc": "시방서.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
  }
 }
