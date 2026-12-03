@@ -16003,5 +16003,181 @@
   "license_logic": null,
   "regions": [],
   "checked_at": "2026-12-03 08:46"
+ },
+ "E012608497": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608500": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608493": {
+  "licenses": [
+   "엔지니어링사업(일반산업기계)"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E142600021": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608498": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608503": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608480": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608474": {
+  "licenses": [
+   "측량업(측지측량업)",
+   "측량업(기타-공공측량업)",
+   "측량업(기타-수치지도제작업)",
+   "측량업(기타-지하시설물측량업)",
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608492": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608489": {
+  "licenses": [
+   "지반조성·포장공사업",
+   "전기공사업"
+  ],
+  "license_logic": "And",
+  "regions": [
+   "전남광주"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608501": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "울산"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608476": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608510": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "서울"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608463": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "제주"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608514": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경기"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E142600020": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E052600469": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "제주 서귀포시",
+   "제주 제주시"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608469": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경북"
+  ],
+  "checked_at": "2026-12-04 08:38"
+ },
+ "E012608515": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경북"
+  ],
+  "checked_at": "2026-12-04 08:38"
  }
 }
