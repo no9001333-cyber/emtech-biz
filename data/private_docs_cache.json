@@ -4886,5 +4886,123 @@
   "regions": [],
   "basis": "공고서 글자 추출 실패(스캔본)",
   "docs_v2": true
+ },
+ "R26BK01856344": {
+  "read": true,
+  "doc": "첨부2. 민간사업자 등 선정 입찰참가신청 관련 구비서류 안내(분당 6,S3구역).hwp",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01879640": {
+  "read": true,
+  "doc": "붙임1-1. 입찰공고문(공사 제2026-16호).hwpx",
+  "licenses": [
+   "지붕건축물조립공사업"
+  ],
+  "regions": [
+   "경기도",
+   "서울특별시",
+   "인천광역시"
+  ],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01869810": {
+  "read": true,
+  "doc": "1. 공고서-장대터널 소화전 소방호스 및 관창 교체공사.hwpx",
+  "licenses": [
+   "소방시설공사업",
+   "전문소방시설공사업",
+   "일반소방시설공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01878616": {
+  "read": true,
+  "doc": "[긴급입찰공고사유서] 2026년 클럽하우스 목욕탕 리모델링 및 사우나 신설.pdf, (긴급)01. 2026년 강원FC 클럽하우스 목욕탕 리모델링 및 사우나 신설 공사_입찰공고서(기계, 건축).hwp",
+  "licenses": [
+   "건축공사업",
+   "실내건축공사업",
+   "기계설비공사업"
+  ],
+  "regions": [
+   "강원특별자치도"
+  ],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01880905": {
+  "read": true,
+  "doc": "2. 정비기반시설 입찰공고.pdf",
+  "licenses": [
+   "하수도설비공사업",
+   "조경시설물공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01879593": {
+  "read": true,
+  "doc": "2. 순천양돈영농조합법인 공고 시방서.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01881609": {
+  "read": true,
+  "doc": "입찰공고.hwp",
+  "licenses": [
+   "전문공사업",
+   "온실공사업",
+   "금속구조물창호온실공사업"
+  ],
+  "regions": [
+   "강원특별자치도"
+  ],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01881943": {
+  "read": true,
+  "doc": "제2026-02호_시공자 선정 입찰공고.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01882302": {
+  "read": false,
+  "doc": "테스트.hwp, 테스트.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01878790": {
+  "read": true,
+  "doc": "농업회사법인_자연드림(주)_입찰공고문_261204.pdf",
+  "licenses": [
+   "건축공사업",
+   "토목건축공사업"
+  ],
+  "regions": [
+   "강원특별자치도"
+  ],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01880934": {
+  "read": true,
+  "doc": "3. 철거 입찰공고.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
  }
 }

@@ -16179,5 +16179,117 @@
    "경북"
   ],
   "checked_at": "2026-12-04 08:38"
+ },
+ "E012608499": {
+  "licenses": [
+   "엔지니어링사업(전기설비)",
+   "엔지니어링사업(정보통신)"
+  ],
+  "license_logic": "Or",
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E012608536": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E012608540": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E142600022": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E012608528": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충남"
+  ],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E012608527": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E012608523": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E012608532": {
+  "licenses": [
+   "항로표지위탁관리업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E102600525": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E102600524": {
+  "licenses": [
+   "엔지니어링사업(비파괴검사)"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E222600009": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E102600523": {
+  "licenses": [
+   "여객자동차운송사업(구역여객자동차운송사업-전세버스)"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E062600557": {
+  "licenses": [
+   "기계가스설비공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 08:44"
+ },
+ "E042600474": {
+  "licenses": [
+   "토목건축공사업",
+   "건축공사업"
+  ],
+  "license_logic": "Or",
+  "regions": [
+   "부산"
+  ],
+  "checked_at": "2026-12-07 08:44"
  }
 }
