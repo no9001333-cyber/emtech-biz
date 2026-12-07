@@ -3998,5 +3998,14 @@
    "정보통신공사업"
   ],
   "notice_url": "https://ebid.kwater.or.kr/sc/file/downloadAtchFileOne.do?xmlValue=%7B%22atchflId%22%3A+%22FMS26120410121870185%22%2C+%22fileSeq%22%3A+1%7D"
+ },
+ "B3202604304": {
+  "found": true,
+  "method": "수의계약(시담)",
+  "qualification": "* 주식회사 미소진건설과 수의시담 진행건입니다.",
+  "regions": [],
+  "basis": "",
+  "checked_at": "2026-12-07 14:07",
+  "private": true
  }
 }

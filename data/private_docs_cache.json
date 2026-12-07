@@ -5004,5 +5004,76 @@
   "regions": [],
   "basis": "",
   "docs_v2": true
+ },
+ "R26BK01872866": {
+  "read": true,
+  "doc": "전기-공고문(변환본).pdf",
+  "licenses": [
+   "전기공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01883616": {
+  "read": true,
+  "doc": "2.1. 공사입찰공고_마창대교 안전시설 보강공사.pdf",
+  "licenses": [
+   "건축공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01883066": {
+  "read": false,
+  "doc": "",
+  "licenses": [],
+  "regions": [],
+  "basis": "공고서 글자 추출 실패(스캔본)",
+  "docs_v2": true
+ },
+ "R26BK01883736": {
+  "read": true,
+  "doc": "연산12구역재개발 시공자 선정을 위한 입찰 공고.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01884044": {
+  "read": true,
+  "doc": "부흥연립 가로주택정비사업조합 시공사 선정 입찰공고.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01872821": {
+  "read": true,
+  "doc": "건축-공고문(변환본).pdf",
+  "licenses": [
+   "건축공사업",
+   "토목건축공사업",
+   "종종합공사건축공사업"
+  ],
+  "regions": [
+   "광주광역시",
+   "전라남도"
+  ],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01883413": {
+  "read": true,
+  "doc": "입찰공고문 강성철 (2).pdf",
+  "licenses": [
+   "금속창호·지붕건축물조립공사업"
+  ],
+  "regions": [
+   "전북특별자치도"
+  ],
+  "basis": "",
+  "docs_v2": true
  }
 }

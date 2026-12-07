@@ -16291,5 +16291,43 @@
    "부산"
   ],
   "checked_at": "2026-12-07 08:44"
+ },
+ "E012608548": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 14:07"
+ },
+ "E012608553": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경북"
+  ],
+  "checked_at": "2026-12-07 14:07"
+ },
+ "E062600559": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 14:07"
+ },
+ "E052600473": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 14:07"
+ },
+ "E052600471": {
+  "licenses": [
+   "기계가스설비공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-07 14:07"
  }
 }
