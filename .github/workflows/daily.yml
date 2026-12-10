@@ -51,7 +51,40 @@ jobs:
         # 시작도 못 하고 죽고 있었습니다 (러너 서비스 계정에 해당 레지스트리 키에
         # 대한 관리자 권한이 없어서 발생). 이 PC에는 이미 Python이 설치되어 있으므로
         # 별도 설치 없이 PATH에 있는 python을 그대로 사용하도록 바꿨습니다.
-        run: python --version
+        #
+        # 2026-12-11: 12-09 09:03(KST) 실행 도중부터 PATH의 "python"이 Microsoft
+        # Store 안내용 가짜 실행 파일로 바뀌어 "Python was not found"로 매일
+        # 실패했습니다(실제 파이썬은 %LOCALAPPDATA%\Python\pythoncore-3.14-64에
+        # 설치돼 있었음). 그래서 이 단계가 실제로 실행되는 python.exe를 직접 찾아
+        # 그 폴더를 PATH 맨 앞에 넣도록 바꿨습니다. 이후 단계의 "python"과 "pip"는
+        # 모두 여기서 찾은 파이썬을 씁니다. 하나도 못 찾으면 원인을 적고 실패합니다.
+        shell: pwsh
+        run: |
+          $candidates = [System.Collections.Generic.List[string]]::new()
+          Get-Command python.exe -All -ErrorAction SilentlyContinue | ForEach-Object { $candidates.Add($_.Source) }
+          Get-ChildItem "$env:LOCALAPPDATA\Python\pythoncore-3*\python.exe" -ErrorAction SilentlyContinue |
+            Sort-Object FullName -Descending | ForEach-Object { $candidates.Add($_.FullName) }
+          Get-ChildItem "$env:LOCALAPPDATA\Programs\Python\Python3*\python.exe" -ErrorAction SilentlyContinue |
+            Sort-Object FullName -Descending | ForEach-Object { $candidates.Add($_.FullName) }
+          if (Get-Command py.exe -ErrorAction SilentlyContinue) {
+            $fromPy = & py.exe -3 -c "import sys; print(sys.executable)" 2>$null
+            if ($LASTEXITCODE -eq 0 -and $fromPy) { $candidates.Add($fromPy.Trim()) }
+          }
+          $exe = $null
+          foreach ($c in $candidates) {
+            if (-not (Test-Path $c)) { continue }
+            $out = & $c -c "import sys; print(sys.version)" 2>$null
+            if ($LASTEXITCODE -eq 0 -and $out) { $exe = $c; break }
+          }
+          if (-not $exe) {
+            Write-Host "::error::이 PC에서 실행 가능한 파이썬을 찾지 못했습니다. PC에서 파이썬이 지워졌거나 설치 관리자 별칭이 꺼졌을 수 있습니다. 확인한 위치: $($candidates -join ', ')"
+            exit 1
+          }
+          $dir = Split-Path $exe
+          Add-Content -Path $env:GITHUB_PATH -Value (Join-Path $dir 'Scripts')
+          Add-Content -Path $env:GITHUB_PATH -Value $dir
+          Write-Host "사용할 파이썬: $exe"
+          & $exe --version
 
       - name: 의존성 설치
         run: pip install -r requirements.txt
