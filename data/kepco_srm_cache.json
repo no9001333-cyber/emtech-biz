@@ -16329,5 +16329,708 @@
   "license_logic": null,
   "regions": [],
   "checked_at": "2026-12-07 14:07"
+ },
+ "E012608703": {
+  "licenses": [
+   "소프트웨어사업자(컴퓨터관련서비스사업)"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608705": {
+  "licenses": [
+   "지반조성·포장공사업",
+   "도장·습식·방수·석공사업",
+   "조경식재·시설물공사업",
+   "철근·콘크리트공사업",
+   "구조물해체·비계공사업",
+   "토목건축공사업",
+   "토목공사업",
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608690": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경기"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608702": {
+  "licenses": [
+   "철근·콘크리트공사업",
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608698": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608647": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "전남광주"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608701": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608695": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "울산"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608649": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "전남광주"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608685": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충북"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608653": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608679": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충남"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608673": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608584": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "대구"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608581": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "대구"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608682": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "전남광주"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608648": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E102600531": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608668": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608654": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충남"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608644": {
+  "licenses": [
+   "측량업(측지측량업)",
+   "측량업(기타-공공측량업)",
+   "측량업(기타-수치지도제작업)",
+   "측량업(기타-지하시설물측량업)",
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608637": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608641": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608639": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-11 09:17"
+ },
+ "E012608640": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "강원"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608655": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "서울"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608666": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "인천"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608661": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경기"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608633": {
+  "licenses": [
+   "항로표지위탁관리업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "인천"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608659": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경기"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608650": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "울산"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608643": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608660": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경기"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608657": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충남"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608645": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경기"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E082600465": {
+  "licenses": [
+   "기계가스설비공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충남 계룡시",
+   "충남 공주시",
+   "충남 금산군",
+   "충남 논산시",
+   "충남 당진시",
+   "충남 보령시",
+   "충남 부여군",
+   "충남 서산시",
+   "충남 서천군",
+   "충남 아산시",
+   "충남 예산군",
+   "충남 천안시 동남구",
+   "충남 청양군",
+   "충남 태안군",
+   "충남 홍성군",
+   "충남 천안시 서북구"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E082600464": {
+  "licenses": [
+   "기계가스설비공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충남 계룡시",
+   "충남 공주시",
+   "충남 금산군",
+   "충남 논산시",
+   "충남 당진시",
+   "충남 보령시",
+   "충남 부여군",
+   "충남 서산시",
+   "충남 서천군",
+   "충남 아산시",
+   "충남 예산군",
+   "충남 천안시 동남구",
+   "충남 청양군",
+   "충남 태안군",
+   "충남 홍성군",
+   "충남 천안시 서북구"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E022600368": {
+  "licenses": [
+   "기계가스설비공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608652": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E042600478": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E042600476": {
+  "licenses": [
+   "기계가스설비공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E062600565": {
+  "licenses": [
+   "지반조성·포장공사업",
+   "실내건축공사업",
+   "토목건축공사업",
+   "건축공사업",
+   "토목공사업"
+  ],
+  "license_logic": "Or",
+  "regions": [
+   "강원"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608604": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E082600461": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E082600462": {
+  "licenses": [
+   "기계가스설비공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E052600480": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충남 계룡시",
+   "충남 공주시",
+   "충남 금산군",
+   "충남 논산시",
+   "충남 당진시",
+   "충남 보령시",
+   "충남 부여군",
+   "충남 서산시",
+   "충남 서천군",
+   "충남 아산시",
+   "충남 예산군",
+   "충남 천안시 동남구",
+   "충남 청양군",
+   "충남 태안군",
+   "충남 홍성군",
+   "충남 천안시 서북구"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608615": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608614": {
+  "licenses": [
+   "전기안전관리대행사업자"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608616": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608608": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "울산"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608582": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608623": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608620": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경남"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608622": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608583": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충남"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608624": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608569": {
+  "licenses": [
+   "지반조성·포장공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "충남"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E082600460": {
+  "licenses": [
+   "실내건축공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "울산 남구",
+   "울산 동구",
+   "울산 북구",
+   "울산 울주군",
+   "울산 중구"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E052600478": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E052600479": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "서울"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E022600366": {
+  "licenses": [
+   "기계가스설비공사업",
+   "전기공사업"
+  ],
+  "license_logic": "Or",
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608590": {
+  "licenses": [
+   "정보통신공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경북"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608612": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "경북"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E102600527": {
+  "licenses": [],
+  "license_logic": null,
+  "regions": [
+   "전남광주 영광군"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E062600563": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608475": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [
+   "서울"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608520": {
+  "licenses": [
+   "감리업(전력전문감리)"
+  ],
+  "license_logic": null,
+  "regions": [
+   "서울"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E012608518": {
+  "licenses": [
+   "토목공사업",
+   "전기공사업"
+  ],
+  "license_logic": "And",
+  "regions": [
+   "서울"
+  ],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E052600476": {
+  "licenses": [
+   "측정대행업(대기분야)"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E022600364": {
+  "licenses": [
+   "기계가스설비공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
+ },
+ "E082600459": {
+  "licenses": [
+   "전기공사업"
+  ],
+  "license_logic": null,
+  "regions": [],
+  "checked_at": "2026-12-11 09:18"
  }
 }

@@ -5075,5 +5075,143 @@
   ],
   "basis": "",
   "docs_v2": true
+ },
+ "R26BK01884963": {
+  "read": true,
+  "doc": "덕진공원 일원 가로주택정비사업조합 시공자 수의계약 우선협상대상자 선정 입찰공고.pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01887264": {
+  "read": true,
+  "doc": "01. 산본 9-2구역 재건축사업 입찰공고문[직인].pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01895233": {
+  "read": false,
+  "doc": "",
+  "licenses": [],
+  "regions": [],
+  "basis": "공고서 글자 추출 실패(스캔본)",
+  "docs_v2": true
+ },
+ "R26BK01896221": {
+  "read": true,
+  "doc": "1. 입찰공고문.pdf",
+  "licenses": [
+   "토목공사업",
+   "건축공사업",
+   "조경공사업",
+   "소방시설공사업",
+   "전기공사업",
+   "정보통신공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01885168": {
+  "read": true,
+  "doc": "공고문.pdf",
+  "licenses": [
+   "실내건축공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01884202": {
+  "read": false,
+  "doc": "",
+  "licenses": [],
+  "regions": [],
+  "basis": "공고서 글자 추출 실패(스캔본)",
+  "docs_v2": true
+ },
+ "R26BK01896280": {
+  "read": true,
+  "doc": "지구촌교회 수지채플 본당 및 지하주차장 증축공사 시공사 선정 입찰 공고문.pdf",
+  "licenses": [
+   "건축공사업",
+   "토목건축공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01888545": {
+  "read": true,
+  "doc": "2026년 청년창업 스마트팜 패키지 지원사업-명지우.hwp",
+  "licenses": [
+   "금속창호·지붕건축물조립공사업",
+   "금속·구조물·창호온실공사업"
+  ],
+  "regions": [
+   "전북특별자치도"
+  ],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01892722": {
+  "read": true,
+  "doc": "입찰공고 및 제안요청서_2027 대전월드컵경기장 및 덕암축구센터 등 천연잔디 유지관리 공사_26.12.09.hwp",
+  "licenses": [
+   "조경식재공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01884361": {
+  "read": true,
+  "doc": "01-1 녹번동73-8 입찰공고문(시공자).pdf",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01894629": {
+  "read": true,
+  "doc": "261210_용호1 시공자 입찰 공고.hwpx",
+  "licenses": [],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01896028": {
+  "read": true,
+  "doc": "4.1. 공사입찰공고_마창대교 안전시설 보강공사.pdf",
+  "licenses": [
+   "건축공사업"
+  ],
+  "regions": [],
+  "basis": "",
+  "docs_v2": true
+ },
+ "R26BK01884245": {
+  "read": false,
+  "doc": "",
+  "licenses": [],
+  "regions": [],
+  "basis": "공고서 글자 추출 실패(스캔본)",
+  "docs_v2": true
+ },
+ "R26BK01891993": {
+  "read": true,
+  "doc": "도시가스인입배관철거공사 입찰공고문.pdf, 도시가스인입배관철거공사 입찰지침서.hwp",
+  "licenses": [
+   "도시가스인입배관철거공사업",
+   "기계가스설비공사업"
+  ],
+  "regions": [
+   "울산광역시"
+  ],
+  "basis": "",
+  "docs_v2": true
  }
 }
